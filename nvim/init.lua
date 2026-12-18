@@ -201,7 +201,8 @@ local plugins = {
   {
     'folke/ts-comments.nvim',
     opts = {},
-    event = 'VeryLazy'
+    event = 'VeryLazy',
+    version = false,
   },
   -- Guess indent styles and apply from the file.
   {
